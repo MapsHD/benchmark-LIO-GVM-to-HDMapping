@@ -1,10 +1,20 @@
 # LIO-GVM to HDMapping simplified instruction
 
 ## Step 1 (prepare data)
-Download the dataset `reg-1.bag` by clicking [link](https://cloud.cylab.be/public.php/dav/files/7PgyjbM2CBcakN5/reg-1.bag) (it is part of [Bunker DVI Dataset](https://charleshamesse.github.io/bunker-dvi-dataset)).
+Download the dataset `reg-1.bag` by clicking [link](https://cloud.cylab.be/public.php/dav/files/7PgyjbM2CBcakN5/reg-1.bag) or from the [Zenodo](https://zenodo.org/records/23069933) mirror (it is part of [Bunker DVI Dataset](https://charleshamesse.github.io/bunker-dvi-dataset)).
 
-File 'reg-1.bag' is an input for further calculations.
-It should be located in '~/hdmapping-benchmark/data'.
+On Zenodo the bag archive is split into `reg-1.zip.part-000`, `reg-1.zip.part-001`, etc.,
+download all parts, then merge and extract them:
+
+```bash
+cd ~/Downloads
+cat reg-1.zip.part-0* > full.zip
+zip -F full.zip --out full-fixed.zip
+unzip full-fixed.zip
+```
+
+File `reg-1.bag` is an input for further calculations.
+It should be located in `~/hdmapping-benchmark/data`.
 
 
 ## Step 2 (prepare docker)
