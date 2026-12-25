@@ -43,9 +43,6 @@ RUN mkdir -p /ws_livox/src && \
     source /opt/ros/noetic/setup.bash && \
     cd /ws_livox && catkin_make
 
-COPY patches/config/ /ros_ws/src/lio_gvm/config/
-COPY patches/launch/ /ros_ws/src/lio_gvm/launch/
-
 WORKDIR /ros_ws
 
 COPY ./src ./src
