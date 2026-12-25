@@ -34,11 +34,21 @@ cd ~/hdmapping-benchmark/data
 ~/hdmapping-benchmark/benchmark-LIO-GVM-to-HDMapping/docker_session_run-ros1-lio-gvm.sh reg-1.bag .
 ```
 
+While the bag plays you can watch LIO-GVM build the map live in RViz:
+
+![LIO-GVM running in RViz](images/RVIZ.png)
+
 ## Step 4 (Open and visualize data)
 Expected data should appear in ~/hdmapping-benchmark/data/output_hdmapping-lio-gvm
 Use tool [multi_view_tls_registration_step_2](https://github.com/MapsHD/HDMapping) to open session.json from ~/hdmapping-benchmark/data/output_hdmapping-LIO-GVM.
 
 You should see following data in folder '~/hdmapping-benchmark/data/output_hdmapping-LIO-GVM'
+
+![LIO-GVM session opened in HDMapping multi_view_tls_registration_step_2, top view](images/STEP_2_1.png)
+
+![LIO-GVM session opened in HDMapping multi_view_tls_registration_step_2, side view](images/STEP_2_2.png)
+
+You should see the following data in folder `~/hdmapping-benchmark/data/output_hdmapping-resple2`:
 
 lio_initial_poses.reg
 
