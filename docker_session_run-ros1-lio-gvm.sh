@@ -74,7 +74,7 @@ docker run -it --rm \
     tmux send-keys -t '"$TMUX_SESSION"' '\''sleep 5
 source /opt/ros/noetic/setup.bash
 source /ros_ws/devel/setup.bash
-roslaunch lio_gvm mapping_mid360.launch rviz:=true use_sim_time:=true
+roslaunch lio-gvm-to-hdmapping lio_gvm_canonical.launch rviz:=true use_sim_time:=true
 '\'' C-m
 
     # ---------- PANEL 2: rosbag record ----------
