@@ -23,7 +23,7 @@ mkdir -p ~/hdmapping-benchmark
 cd ~/hdmapping-benchmark
 git clone https://github.com/MapsHD/benchmark-LIO-GVM-to-HDMapping  --recursive
 cd benchmark-LIO-GVM-to-HDMapping
-git checkout Bunker-DVI-Dataset-reg-1
+git checkout hdmapping-benchmark-canonical
 docker build -t lio-gvm_noetic .
 ```
 
