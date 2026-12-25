@@ -48,7 +48,6 @@ You should see following data in folder '~/hdmapping-benchmark/data/output_hdmap
 
 ![LIO-GVM session opened in HDMapping multi_view_tls_registration_step_2, side view](images/STEP_2_2.png)
 
-You should see the following data in folder `~/hdmapping-benchmark/data/output_hdmapping-resple2`:
 
 lio_initial_poses.reg
 
