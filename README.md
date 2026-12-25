@@ -11,7 +11,7 @@ It should be located in '~/hdmapping-benchmark/data'.
 ```shell
 mkdir -p ~/hdmapping-benchmark
 cd ~/hdmapping-benchmark
-git clone --recursive -b Bunker-DVI-Dataset-reg-1 https://github.com/MapsHD/benchmark-LIO-GVM-to-HDMapping
+git clone --recursive -b hdmapping-benchmark-canonical https://github.com/MapsHD/benchmark-LIO-GVM-to-HDMapping
 cd benchmark-LIO-GVM-to-HDMapping
 docker build -t lio-gvm_noetic .
 ```
