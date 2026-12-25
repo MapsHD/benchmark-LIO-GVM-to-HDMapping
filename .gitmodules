@@ -1,0 +1,9 @@
+[submodule "src/lio_gvm"]
+	path = src/lio_gvm
+	url = https://github.com/Ji1Xingyu/lio_gvm.git
+[submodule "src/lio-gvm-to-hdmapping/src/3rdparty/LASzip"]
+	path = src/lio-gvm-to-hdmapping/src/3rdparty/LASzip
+	url = https://github.com/LASzip/LASzip.git
+[submodule "src/livox_ros_driver"]
+	path = src/livox_ros_driver
+	url = https://github.com/Livox-SDK/livox_ros_driver.git
